@@ -262,8 +262,8 @@ modules:
           tag-pattern: ^v([\d.]+)$
       - type: git
         url: https://github.com/ankitects/anki.git
-        tag: '26.09.5'
-        commit: c2d0ab093763cc00321732deca7725adb645b832
+        tag: '26.11'
+        commit: 3bd448040c3dd432134fa2e0284dd9a703b0b726
         x-checker-data:
           type: json
           url: https://api.github.com/repos/ankitects/anki/releases/latest

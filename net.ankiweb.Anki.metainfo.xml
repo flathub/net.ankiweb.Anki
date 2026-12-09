@@ -32,8 +32,8 @@
     <color type="primary" scheme_preference="dark">#5d90b2</color>
   </branding>
   <releases>
-    <release version="26.09.5" date="2026-12-02">
-      <url type="details">https://github.com/ankitects/anki/releases/tag/26.09.5</url>
+    <release version="26.11" date="2026-12-09">
+      <url type="details">https://github.com/ankitects/anki/releases/tag/26.11</url>
     </release>
   </releases>
   <provides>
